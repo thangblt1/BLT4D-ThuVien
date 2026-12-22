@@ -1,13 +1,11 @@
 # Tuyên bố hợp đồng với các nhà phát triển
 
-Nội dung đang chờ bổ sung.
-
 | Mục | Nội dung |
 |---|---|
-| Nhà phát triển / bên cho phép | |
-| Mô hình được áp dụng | |
-| Quyền được cấp (chuyển đổi định dạng, phân phối lại, cho tải trên mạng) | |
-| Đối tượng được dùng | |
-| Thời hạn | |
-| Dòng ghi bản quyền bắt buộc | |
-| Liên hệ xác nhận | |
+| Nhà phát triển / bên cho phép | Kalloc Studios, thông qua bên được ủy quyền |
+| Mô hình được áp dụng | Mô hình máy theo Phụ lục 01 của hợp đồng |
+| Quyền được cấp | Chuyển đổi định dạng, chỉnh sửa, phân phối qua mạng và cấp phép lại dưới tên và logo BLT3D |
+| Đối tượng được dùng | Người dùng BLT3D / BLT4D |
+| Thời hạn | Đến 12/2030 |
+| Dòng ghi bản quyền bắt buộc | Mô hình gốc © Kalloc Studios |
+| Liên hệ xác nhận | Đỗ Thế Thắng |
